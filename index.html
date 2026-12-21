@@ -31,10 +31,9 @@
     .wrap { width: min(100%, 720px); }
     header { text-align: center; margin-bottom: 34px; }
     .brand-mark {
-      width: 76px; height: 76px; margin: 0 auto 18px; border-radius: 23px;
-      display: grid; place-items: center; background: linear-gradient(145deg, #2088f5, #0754b6);
-      box-shadow: 0 14px 34px rgba(22,119,232,.25), inset 0 1px 0 rgba(255,255,255,.25);
-      font-size: 30px; font-weight: 800; letter-spacing: -2px;
+      width: 110px; height: 110px; margin: 0 auto 18px;
+      display: block; object-fit: contain; border-radius: 20px;
+      filter: drop-shadow(0 12px 24px rgba(22,119,232,.2));
     }
     h1 { margin: 0; font-size: clamp(29px, 6vw, 42px); letter-spacing: -.9px; }
     h1 span { color: var(--orange); }
@@ -67,6 +66,7 @@
       body { padding: 34px 16px; }
       .links { grid-template-columns: 1fr; gap: 10px; }
       .link-card { min-height: 74px; }
+      .brand-mark { width: 96px; height: 96px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; }
@@ -76,7 +76,7 @@
 <body>
   <main class="wrap">
     <header>
-      <div class="brand-mark" aria-hidden="true">TS</div>
+      <img class="brand-mark" src="tech%20sky%20studio%20logo.webp" alt="Tech Sky Studio logo">
       <h1>TECH SKY <span>STUDIO</span></h1>
       <p class="tagline">Creative Design. Professional Vision.</p>
     </header>
