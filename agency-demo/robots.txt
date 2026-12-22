@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web-by7.github.io/tech-sky-studio-social-hub/agency-demo/sitemap.xml
